@@ -42,14 +42,14 @@ const Chef = () => {
         <motion.div variants={chefItemVariants}>
           <SubHeading title="Chef's word" />
         </motion.div>
-        <motion.h1 className="headtext__cormorant" variants={chefItemVariants}>What we believe in</motion.h1>
+        <motion.h1 className="headtext__cormorant" variants={chefItemVariants}>What we believe</motion.h1>
 
         <motion.div className="app__chef-content" variants={chefContentVariants}>
           <motion.div className="app__chef-content_quote" variants={chefItemVariants}>
             <img src={images.quote} alt="quote_image" />
-            <p className="p__opensans">Lorem ipsum dolor sit amet, consectetur adipiscing elit auctor sit .</p>
+            <p className="p__opensans">We believe a restaurant should not feel cold or transactional.</p>
           </motion.div>
-          <motion.p className="p__opensans" variants={chefItemVariants}> auctor sit iaculis in arcu. Vulputate nulla lobortis mauris eget sit. Nulla scelerisque scelerisque congue ac consequat, aliquam molestie lectus eu. Congue iaculis integer curabitur semper sit nunc. </motion.p>
+          <motion.p className="p__opensans" variants={chefItemVariants}> The moment you walk through our doors, you are treated like an old family friend returning home. We believe in big smiles, generous portions, unhurried dinners, and an atmosphere where laughter is encouraged. </motion.p>
         </motion.div>
 
         <motion.div className="app__chef-sign" variants={chefItemVariants}>

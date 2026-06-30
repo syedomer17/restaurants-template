@@ -62,10 +62,10 @@ const Footer = () => {
           transition={{ duration: 1, ease: easeSmooth, delay: 0.1 }}
         >
           <h1 className="app__footer-headtext">Working Hours</h1>
-          <p className="p__opensans">Monday-Friday:</p>
-          <p className="p__opensans">08:00 am - 12:00 am</p>
-          <p className="p__opensans">Saturday-Sunday:</p>
-          <p className="p__opensans">07:00 am - 11:00 pm</p>
+          <p className="p__opensans">Monday-Saturday:</p>
+          <p className="p__opensans">06:00 am - 09:00 pm</p>
+          <p className="p__opensans">Sunday:</p>
+          <p className="p__opensans">07:00 am - 09:00 pm</p>
         </motion.div>
       </div>
 
