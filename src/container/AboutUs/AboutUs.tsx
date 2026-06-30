@@ -13,7 +13,7 @@ const AboutUs = () => {
   return (
     <div ref={ref} className="app__aboutus app__bg flex__center section__padding" id="about">
       <div className="app__aboutus-overlay flex__center">
-        <img src={images.G} alt="G_overlay" />
+        <span className="app__aboutus-overlay-text">E</span>
       </div>
 
       <div className="app__aboutus-content flex__center">
@@ -23,9 +23,10 @@ const AboutUs = () => {
           animate={isInView ? { opacity: 1, x: 0 } : {}}
           transition={{ duration: 1, ease: easeSmooth }}
         >
-          <h1 className="headtext__cormorant">About Us</h1>
+          <h1 className="headtext__cormorant">Our Story</h1>
           <img src={images.spoon} alt="about_spoon" className="spoon__img" />
-          <p className="p__opensans">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quis pharetra adipiscing ultrices vulputate posuere tristique. In sed odio nec aliquet eu proin mauris et.</p>
+          <h3 className="p__cormorant" style={{ color: 'var(--color-golden)', margin: '1rem 0', textTransform: 'none', fontSize: '1.5rem' }}>Born in Spain, Shared with Love.</h3>
+          <p className="p__opensans">¡El Sazón de Mamá! started generations ago in a small family kitchen in Andalusia. Mamá always believed that food tastes better when it is shared with laughter and a crowded table. When we moved here, we brought her heavily annotated notebook of handwritten recipes, her favorite cast-iron paella pans, and an unyielding commitment to fresh, locally sourced ingredients. Today, her children run the kitchen, but Mamá still drops by to ensure the broth is perfectly seasoned.</p>
           <button type="button" className="custom__button">Know More</button>
         </motion.div>
 

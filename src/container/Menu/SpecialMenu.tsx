@@ -2,7 +2,7 @@ import React from 'react';
 import { motion, useInView } from 'framer-motion';
 
 import { SubHeading, MenuItem } from '../../components';
-import { data, images } from '../../constants';
+import { data } from '../../constants';
 import './SpecialMenu.css';
 
 const easeSmooth = [0.65, 0, 0.35, 1] as const;
@@ -19,45 +19,67 @@ const SpecialMenu = () => {
         animate={isInView ? { opacity: 1, y: 0 } : {}}
         transition={{ duration: 0.9, ease: easeSmooth }}
       >
-        <SubHeading title="Menu that fits your palatte" />
-        <h1 className="headtext__cormorant">Today&apos;s Special</h1>
+        <SubHeading title="Sabor que nos representa" />
+        <h1 className="headtext__cormorant">Menú Típico Salvadoreño</h1>
       </motion.div>
 
       <div className="app__specialMenu-menu">
+        {/* Desayuno */}
         <motion.div
-          className="app__specialMenu-menu_wine flex__center"
-          initial={{ opacity: 0, x: -56 }}
-          animate={isInView ? { opacity: 1, x: 0 } : {}}
-          transition={{ duration: 1, ease: easeSmooth, delay: 0.1 }}
+          className="app__specialMenu-menu_col flex__center"
+          initial={{ opacity: 0, y: 32 }}
+          animate={isInView ? { opacity: 1, y: 0 } : {}}
+          transition={{ duration: 0.9, ease: easeSmooth, delay: 0.05 }}
         >
-          <p className="app__specialMenu-menu_heading">Wine & Beer</p>
+          <p className="app__specialMenu-menu_heading">Desayuno</p>
           <div className="app__specialMenu_menu_items">
-            {data.wines.map((wine, index) => (
-              <MenuItem key={wine.title + index} title={wine.title} price={wine.price} tags={wine.tags} />
+            {data.desayuno.map((item, index) => (
+              <MenuItem key={item.title + index} title={item.title} price={item.price} tags={item.tags} />
             ))}
           </div>
         </motion.div>
 
+        {/* Sopas */}
         <motion.div
-          className="app__specialMenu-menu_img"
-          style={{ transformOrigin: 'center bottom' }}
-          initial={{ opacity: 0, y: '60%' }}
+          className="app__specialMenu-menu_col flex__center"
+          initial={{ opacity: 0, y: 32 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 1.15, ease: [0.22, 0.61, 0.36, 1], delay: 0.2 }}
+          transition={{ duration: 0.9, ease: easeSmooth, delay: 0.1 }}
         >
-          <img src={images.menu} alt="menu__img" />
+          <p className="app__specialMenu-menu_heading">Sopas</p>
+          <div className="app__specialMenu_menu_items">
+            {data.sopas.map((item, index) => (
+              <MenuItem key={item.title + index} title={item.title} price={item.price} tags={item.tags} />
+            ))}
+          </div>
         </motion.div>
 
+        {/* Platillos (Main Course) */}
         <motion.div
-          className="app__specialMenu-menu_cocktails flex__center"
-          initial={{ opacity: 0, x: 56 }}
-          animate={isInView ? { opacity: 1, x: 0 } : {}}
-          transition={{ duration: 1, ease: easeSmooth, delay: 0.1 }}
+          className="app__specialMenu-menu_col flex__center"
+          initial={{ opacity: 0, y: 32 }}
+          animate={isInView ? { opacity: 1, y: 0 } : {}}
+          transition={{ duration: 0.9, ease: easeSmooth, delay: 0.15 }}
         >
-          <p className="app__specialMenu-menu_heading">Cocktails</p>
+          <p className="app__specialMenu-menu_heading">Platillos</p>
           <div className="app__specialMenu_menu_items">
-            {data.cocktails.map((cocktail, index) => (
-              <MenuItem key={cocktail.title + index} title={cocktail.title} price={cocktail.price} tags={cocktail.tags} />
+            {data.platillos.map((item, index) => (
+              <MenuItem key={item.title + index} title={item.title} price={item.price} tags={item.tags} />
+            ))}
+          </div>
+        </motion.div>
+
+        {/* Especiales */}
+        <motion.div
+          className="app__specialMenu-menu_col flex__center"
+          initial={{ opacity: 0, y: 32 }}
+          animate={isInView ? { opacity: 1, y: 0 } : {}}
+          transition={{ duration: 0.9, ease: easeSmooth, delay: 0.2 }}
+        >
+          <p className="app__specialMenu-menu_heading">Especiales</p>
+          <div className="app__specialMenu_menu_items">
+            {data.especiales.map((item, index) => (
+              <MenuItem key={item.title + index} title={item.title} price={item.price} tags={item.tags} />
             ))}
           </div>
         </motion.div>
@@ -67,7 +89,7 @@ const SpecialMenu = () => {
         style={{ marginTop: 15 }}
         initial={{ opacity: 0, y: 16 }}
         animate={isInView ? { opacity: 1, y: 0 } : {}}
-        transition={{ duration: 0.8, ease: easeSmooth, delay: 0.4 }}
+        transition={{ duration: 0.8, ease: easeSmooth, delay: 0.3 }}
       >
         <button type="button" className="custom__button">View More</button>
       </motion.div>

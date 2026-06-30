@@ -35,6 +35,16 @@
     margin-bottom: 0.75rem;
 }
 
+.app__footer-logo-text {
+    font-family: var(--font-base);
+    color: var(--color-golden);
+    font-size: 2.75rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    margin-bottom: 0.75rem;
+}
+
 
 .app__footer-links_work p:nth-child(2n + 1) {
     margin-bottom: 1rem;
@@ -95,6 +105,9 @@
 @media screen and (max-width: 650px) {
     .app__footer {
         padding: 0 0 2rem 0;
+    }
+    .app__footer-logo-text {
+        font-size: 2rem;
     }
 }
 

@@ -1,58 +1,215 @@
 import images from './images';
 
-const wines = [
+const desayuno = [
   {
-    title: 'Chapel Hill Shiraz',
-    price: '$56',
-    tags: 'AU | Bottle',
+    title: 'Desayuno Salvadoreño',
+    price: '$10.00',
+    tags: 'Eggs | Sweet plantains | Beans | Sour cream | Cheese | Avocado',
   },
   {
-    title: 'Catena Malbee',
-    price: '$59',
-    tags: 'AU | Bottle',
+    title: 'Plátano con Crema',
+    price: '$6.00',
+    tags: 'Fried sweet plantains served with rich Salvadoran sour cream',
   },
   {
-    title: 'La Vieillw Rose',
-    price: '$44',
-    tags: 'FR | 750 ml',
+    title: 'Tamales de Elote',
+    price: '$3.50 ea.',
+    tags: 'Sweet corn tamales, steamed in husks | Served with cream',
   },
   {
-    title: 'Rhino Pale Ale',
-    price: '$31',
-    tags: 'CA | 750 ml',
+    title: 'Tamales de Gallina',
+    price: '$4.00 ea.',
+    tags: 'Chicken tamales seasoned with spices, wrapped in banana leaves',
   },
   {
-    title: 'Irish Guinness',
-    price: '$26',
-    tags: 'IE | 750 ml',
+    title: 'Bistec con Huevo',
+    price: '$11.50',
+    tags: 'Seasoned steak strip served with two fried eggs & beans',
+  },
+  {
+    title: 'Pupusas',
+    price: '$3.50 ea.',
+    tags: 'Thick stuffed corn tortillas | Cheese | Chicharrón | Loroco',
+  },
+  {
+    title: 'Baleadas Hondureñas',
+    price: '$7.00',
+    tags: 'Folded flour tortilla | Beans | Salvadoran cheese | Scrambled eggs',
+  },
+  {
+    title: 'Empanadas de Plátano',
+    price: '$5.50',
+    tags: 'Fried plantain shells filled with milk custard or sweet beans',
   },
 ];
 
-const cocktails = [
+const sopas = [
   {
-    title: 'Aperol Sprtiz',
-    price: '$20',
-    tags: 'Aperol | Villa Marchesi prosecco | soda | 30 ml',
+    title: 'Sopa de Res',
+    price: '$13.50',
+    tags: 'Hearty beef bone soup | Cassava | Sweet plantain | Corn | Cabbage',
   },
   {
-    title: "Dark 'N' Stormy",
-    price: '$16',
-    tags: 'Dark rum | Ginger beer | Slice of lime',
+    title: 'Sopa de Gallina',
+    price: '$12.00',
+    tags: 'Free-range chicken soup | Carrots | Potatoes | House herbs',
   },
   {
-    title: 'Daiquiri',
-    price: '$10',
-    tags: 'Rum | Citrus juice | Sugar',
+    title: 'Sopa de Marisco',
+    price: '$16.50',
+    tags: 'Seafood mix broth | Shrimp | Crab | Mussels | Whole fish',
   },
   {
-    title: 'Old Fashioned',
-    price: '$31',
-    tags: 'Bourbon | Brown sugar | Angostura Bitters',
+    title: 'Sopa de Mondongo',
+    price: '$14.50',
+    tags: 'Tripe soup | Cabbage | Cassava | Sweet plantain | Spiced broth',
   },
   {
-    title: 'Negroni',
-    price: '$26',
-    tags: 'Gin | Sweet Vermouth | Campari | Orange garnish',
+    title: 'Sopa de Tortilla',
+    price: '$10.00',
+    tags: 'Tomato broth | Crispy corn tortilla strips | Avocado | Melted cheese',
+  },
+  {
+    title: 'Pozole Rojo',
+    price: '$12.50',
+    tags: 'Pork & hominy corn soup | Red chili pepper broth | Fresh cabbage',
+  },
+];
+
+const platillos = [
+  {
+    title: 'Carne Asada',
+    price: '$16.50',
+    tags: 'Grilled ribs | Casamiento | Avocado | Salvadoreño cheese | Tortilla',
+  },
+  {
+    title: 'Pollo con Chorizo',
+    price: '$14.50',
+    tags: 'Sauteed chicken | Spicy Salvadoran chorizo | Rice | Warm tortillas',
+  },
+  {
+    title: 'Pollo Guisado',
+    price: '$13.50',
+    tags: 'Salvadoran-style chicken stew | Potatoes | Carrots | Rich tomato sauce',
+  },
+  {
+    title: 'Pollo en Crema',
+    price: '$14.00',
+    tags: 'Chicken strips | Cream & bell pepper reduction | Salvadoran rice',
+  },
+  {
+    title: 'Chicharrones',
+    price: '$11.50',
+    tags: 'Crispy fried pork chunks | Fried yuca | Curtido cabbage salad',
+  },
+  {
+    title: 'Chicharrones Entomatados',
+    price: '$12.50',
+    tags: 'Fried pork chunks sauteed in fresh tomato & onion sauce',
+  },
+  {
+    title: 'Fajita Mixta',
+    price: '$17.50',
+    tags: 'Grilled beef strip | Chicken breast | Bell peppers | Onions | Rice',
+  },
+  {
+    title: 'Fajita de Chorizo con Camarones',
+    price: '$18.50',
+    tags: 'Salvadoran chorizo | Sautéed prawns | Bell peppers | Onions',
+  },
+];
+
+const especiales = [
+  {
+    title: 'Camarones Entomatados',
+    price: '$17.00',
+    tags: 'Sauteed prawns | Rich tomato & onion sauce | Rice | Fresh salad',
+  },
+  {
+    title: 'Costilla de Res',
+    price: '$16.00',
+    tags: 'Slow-braised beef ribs | Rice | Beans | Fresh house salad',
+  },
+  {
+    title: 'Lengua Guisada',
+    price: '$15.50',
+    tags: 'Tender beef tongue simmered in rich Salvadoran red sauce | Rice',
+  },
+  {
+    title: 'Carne Guisada',
+    price: '$14.50',
+    tags: 'Traditional Salvadoran beef stew | Potatoes | Carrots | Rice',
+  },
+];
+
+const streetFoodLeft = [
+  {
+    title: 'Esquite',
+    price: '$4.50',
+    tags: 'Corn in a cup | Mayonnaise | Cotija cheese | Chili powder | Lime',
+  },
+  {
+    title: 'Nachos Preparados',
+    price: '$7.00',
+    tags: 'Tortilla chips | Warm cheese | Jalapeños | Beans | Salsa',
+  },
+  {
+    title: 'Pepino',
+    price: '$3.50',
+    tags: 'Sliced cucumbers | Fresh lime | Salt | Tajín',
+  },
+  {
+    title: 'Zambos Preparados',
+    price: '$6.50',
+    tags: 'Zambos plantain chips | Shredded cabbage | Cotija cheese | Hot sauce',
+  },
+  {
+    title: 'Charamuscas',
+    price: '$2.50',
+    tags: 'Traditional frozen fruit icebag | Sweet mango & pineapple juice',
+  },
+  {
+    title: 'Choco Bananos',
+    price: '$3.00',
+    tags: 'Frozen banana | Dark chocolate dip | Colorful sprinkles',
+  },
+];
+
+const streetFoodRight = [
+  {
+    title: 'Fresas con Crema',
+    price: '$6.00',
+    tags: 'Sweet strawberries | Fresh whipped cream | Condensed milk',
+  },
+  {
+    title: 'Mangos',
+    price: '$4.00',
+    tags: 'Sliced mango slices | Lime juice | Salt | Tajín',
+  },
+  {
+    title: 'Jicama',
+    price: '$4.00',
+    tags: 'Crispy jicama strips | Lime juice | Salt | Tajín',
+  },
+  {
+    title: 'Licuados',
+    price: '$5.00',
+    tags: 'Creamy milkshakes | Choice of banana, strawberry, or mango',
+  },
+  {
+    title: 'Elote Loco',
+    price: '$5.00',
+    tags: 'Corn on the cob | Mayo | Cotija cheese | Ketchup | Mustard | Hot sauce',
+  },
+  {
+    title: 'Maruchan Preparada',
+    price: '$6.50',
+    tags: 'Instant ramen | Corn kernels | Hot sauce | Cheese | Lime juice',
+  },
+  {
+    title: 'Chicharrón Preparado',
+    price: '$7.50',
+    tags: 'Wheat chicharrón sheet | Cabbage | Pork rinds | Sour cream | Salsa',
   },
 ];
 
@@ -79,4 +236,4 @@ const awards = [
   },
 ];
 
-export default { wines, cocktails, awards };
+export default { desayuno, sopas, platillos, especiales, streetFoodLeft, streetFoodRight, awards };

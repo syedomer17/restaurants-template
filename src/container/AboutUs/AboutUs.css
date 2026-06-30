@@ -13,6 +13,17 @@
     z-index: 0;
 }
 
+.app__aboutus-overlay-text {
+    font-family: var(--font-base);
+    color: rgba(220, 202, 135, 0.04);
+    font-size: 26rem;
+    font-weight: 700;
+    line-height: 1;
+    z-index: 0;
+    user-select: none;
+    pointer-events: none;
+}
+
 .app__aboutus-content {
     width: 100%;
     z-index: 2;
@@ -69,7 +80,7 @@
     }
 
     .app__aboutus-content_knife {
-        margin: 4rem 0;
+        display: none !important;
     }
 }
 
@@ -77,5 +88,8 @@
     .app__aboutus-overlay img {
         width: 80%;
         height: 320px;
+    }
+    .app__aboutus-overlay-text {
+        font-size: 14rem;
     }
 }

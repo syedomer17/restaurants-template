@@ -50,14 +50,14 @@ const Header = () => (
         <SubHeading title="Chase the new flavour" />
       </motion.div>
       <motion.h1 className="app__header-h1" variants={itemVariants}>
-        The Key To Fine Dining
+        The Flavor That Brings You Home
       </motion.h1>
       <motion.p
         className="p__opensans"
         style={{ margin: '2rem 0' }}
         variants={itemVariants}
       >
-        Sit tellus lobortis sed senectus vivamus molestie. Condimentum volutpat morbi facilisis quam scelerisque sapien. Et, penatibus aliquam amet tellus
+        Welcome to ¡El Sazón de Mamá!, where every dish is a love letter to Spain. Located in the heart of the neighborhood, we bring you the vibrant energy of Madrid tapas and the coastal warmth of Valencian paellas. We don’t just serve meals; we share our family traditions.
       </motion.p>
       <motion.div variants={itemVariants}>
         <button type="button" className="custom__button">Explore Menu</button>
