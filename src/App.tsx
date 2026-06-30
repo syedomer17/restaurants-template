@@ -4,7 +4,7 @@ import { Navbar } from './components';
 import './App.css';
 
 const App: React.FC = () => (
-  <div style={{ overflowX: 'hidden', maxWidth: '100%' }}>
+  <div style={{ maxWidth: '100%' }}>
     <Navbar />
     <Header />
     <AboutUs />
